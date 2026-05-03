@@ -184,7 +184,7 @@ Priority rule:
 
 Sender name:
 
-- Mr. Yue
+- Chuck Cheng
 
 Company:
 
@@ -192,11 +192,11 @@ Company:
 
 Email:
 
-- 474936750@qq.com
+- wpwebsitecc@gmail.com
 
 Phone / WhatsApp:
 
-- +86 136 9654 6081
+- +86 181 1040 2889
 
 ## 10. Outreach Style
 
