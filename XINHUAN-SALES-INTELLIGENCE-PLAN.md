@@ -11,7 +11,7 @@ The system should help Xinhua:
 - Find better prospects.
 - Qualify real buying opportunities.
 - Understand technical and procurement requirements.
-- Prepare targeted cold email and cold call intelligence.
+- Prepare source-backed prospect intelligence that salespeople can use for cold email and cold calls.
 - Support quotation, proposal, and meeting preparation.
 - Build a reusable lead database for future follow-up.
 
@@ -203,9 +203,9 @@ Buying role mapping:
 - User / operator: plant manager, maintenance manager, facility manager.
 - Channel partner: distributor owner, sales director, import manager.
 
-### 5.5 Cold Outreach Intelligence
+### 5.5 Prospect Intelligence For Sales Outreach
 
-This is the first major product direction. The system should help salespeople know who to contact, why now, and what to say.
+This is the first major product direction. The system should help salespeople understand the prospect before outreach: what the company does, why it may fit Xinhua, which contact path or role to use, and what facts support the lead score.
 
 Input:
 
@@ -214,15 +214,21 @@ Input:
 
 Output per prospect:
 
+- Company profile.
 - Buyer type.
+- Visible business signals.
+- Transformer, substation, switchgear, voltage, EPC, factory, renewable-energy, or project signals.
 - Best contact roles.
 - Contact names, emails, phones, and social links if found.
-- Reason to reach out now.
+- Reason this prospect may be relevant.
 - Personalization hook.
 - Likely transformer or electrical-equipment need.
-- Cold email draft.
-- Cold call opener.
-- Follow-up message.
+- Lead score.
+- Missing information.
+- Recommended next action for the sales team.
+- Optional cold email draft.
+- Optional cold call opener.
+- Optional follow-up message.
 - Confidence level.
 - Source URLs.
 
@@ -449,11 +455,11 @@ Deliverable:
 
 - Planning documents and schemas only.
 
-### Stage 1: Single Prospect Outreach Brief
+### Stage 1: Single Prospect Intelligence Brief
 
 Purpose:
 
-- Turn one company URL into a practical cold outreach brief.
+- Turn one company URL into a practical sales intelligence brief.
 
 Core capabilities:
 
@@ -463,15 +469,15 @@ Core capabilities:
 - Find visible contact information.
 - Identify likely relevant roles.
 - Detect reasons to reach out.
-- Generate cold email draft.
-- Generate cold call opener.
-- Generate follow-up message.
+- Generate lead score.
+- Summarize useful sales intelligence.
+- Generate optional cold email draft, cold call opener, and follow-up message.
 - Save source URLs and confidence level.
 
 Deliverable:
 
-- `xinhuan-sales outreach-brief <url>`
-- Markdown output: `OUTREACH-BRIEF.md`
+- `xinhuan-sales prospect-brief <url>`
+- Markdown output: `PROSPECT-BRIEF.md`
 
 ### Stage 2: Xinhua Lead Scoring
 
@@ -603,7 +609,7 @@ Before implementation, clarify:
 
 Start with a focused prototype:
 
-Analyze one prospect company URL and produce a Xinhua-specific cold outreach brief with:
+Analyze one prospect company URL and produce a Xinhua-specific prospect intelligence brief with:
 
 - Company summary.
 - Buyer type.
@@ -612,9 +618,8 @@ Analyze one prospect company URL and produce a Xinhua-specific cold outreach bri
 - Reason to reach out now.
 - Personalization hook.
 - Likely transformer or electrical-equipment need.
-- Cold email draft.
-- Cold call opener.
-- Follow-up message.
+- Useful information for the sales team.
+- Optional cold email draft, cold call opener, and follow-up message.
 - Confidence level.
 - Source URLs.
 

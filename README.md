@@ -2,6 +2,23 @@
   <img src="banner.svg" alt="AI Sales Team for Claude Code" width="100%">
 </p>
 
+## Xinhua Stage 1: Prospect Intelligence Brief
+
+This fork is being adapted for Hefei Xinhuan Transformer Co., Ltd. The first practical workflow is a transformer-focused prospect intelligence brief that salespeople can use before cold email or cold calls:
+
+```bash
+python scripts/xinhuan_outreach_brief.py https://osaipower.me/ --output-dir reports --json
+```
+
+Output:
+
+- `OUTREACH-BRIEF-[company-name].md`
+- optional `OUTREACH-BRIEF-[company-name].json`
+
+The Stage 1 brief prioritizes company snapshot, buyer type, Xinhua relevance, lead score, contact paths, project/electrical-equipment signals, missing information, recommended next action, and source URLs. Optional cold email, cold call, and follow-up text can be included as support, but the main value is clean prospect information for the sales team.
+
+Stage 1 intentionally does not include CRM, automatic sending, dashboard UI, paid scraping, or batch crawling.
+
 <p align="center">
   <a href="#quick-start"><img src="https://img.shields.io/badge/install-one--liner-blue?style=for-the-badge" alt="Install"></a>
   <a href="#commands"><img src="https://img.shields.io/badge/14_skills-ready-8b5cf6?style=for-the-badge" alt="14 Skills"></a>

@@ -1,48 +1,50 @@
-# Stage 1 Outreach Brief Specification
+# Stage 1 Prospect Intelligence Brief Specification
 
-Status: planning only. No implementation started.
+Status: active Stage 1 direction.
 
 ## 1. Purpose
 
-Stage 1 should turn one prospect company URL into a practical cold outreach brief for Xinhua salespeople.
+Stage 1 should turn one prospect company URL into a practical prospect intelligence brief for Xinhua salespeople.
 
 The brief must answer:
 
 - Who is this company?
 - Why might they be relevant to Xinhua?
-- Who should we contact?
-- Why contact them now?
-- What should we say in a cold email?
-- What should we say in a cold call?
-- What facts support the outreach angle?
+- What do they do?
+- What project, product, voltage, substation, EPC, contractor, factory, or renewable-energy signals are visible?
+- What contact paths are available?
+- Which role should the sales team try to reach?
+- What facts support the lead score?
 - What information is missing?
 
-The goal is not a long research report. The goal is a useful sales prep document.
+The goal is not to automate outreach yet. The goal is to collect clean, source-backed information that the sales team can use for their own cold email and cold calls.
+
+Cold email, cold call, and follow-up text can be included as optional support, but the main value is prospect information.
 
 ## 2. Command Concept
 
 Future command:
 
 ```text
-xinhuan-sales outreach-brief <company_url>
+xinhuan-sales prospect-brief <company_url>
 ```
 
 Example:
 
 ```text
-xinhuan-sales outreach-brief https://example-epc-company.com
+xinhuan-sales prospect-brief https://example-epc-company.com
 ```
 
 Output:
 
 ```text
-OUTREACH-BRIEF-[company-name].md
+PROSPECT-BRIEF-[company-name].md
 ```
 
 Optional JSON output later:
 
 ```text
-OUTREACH-BRIEF-[company-name].json
+PROSPECT-BRIEF-[company-name].json
 ```
 
 ## 3. Required Inputs
@@ -72,7 +74,7 @@ Defaults:
 The Markdown brief should use this structure.
 
 ```markdown
-# Xinhua Cold Outreach Brief: [Company Name]
+# Xinhua Prospect Intelligence Brief: [Company Name]
 
 Generated: [Date]
 Website: [URL]
@@ -88,7 +90,7 @@ Confidence: [High / Medium / Low]
 | Buyer Type | [EPC / Distributor / Utility / Factory / Contractor / Unknown] |
 | Likely Xinhua Fit | [High / Medium / Low] |
 | Best First Contact Role | [Role] |
-| Best Outreach Channel | [Email / Phone / LinkedIn / Website Form / Unknown] |
+| Best Contact Path | [Email / Phone / LinkedIn / Website Form / Unknown] |
 
 ## 2. Why This Company May Matter
 
@@ -117,19 +119,35 @@ Confidence: [High / Medium / Low]
 
 [Recommended role and why]
 
-## 5. Personalization Hooks
+## 5. Useful Sales Intelligence
+
+### Visible Business Signals
+
+- [What the company does]
+- [Industries served]
+- [Project or service evidence]
+
+### Transformer / Electrical Equipment Signals
+
+- [Voltage, transformer, substation, switchgear, MV/LV, EPC, or project clues]
+
+### Contact / Organization Signals
+
+- [Emails, phones, departments, names, titles, or role clues]
+
+## 6. Personalization Hooks
 
 - [Hook 1: specific fact from website/project/news]
 - [Hook 2]
 - [Hook 3]
 
-## 6. Cold Email Draft
+## 7. Optional Cold Email Draft
 
 **Subject:** [Subject line]
 
 [Email body]
 
-## 7. Cold Call Opener
+## 8. Optional Cold Call Opener
 
 [Short call opener script]
 
@@ -139,27 +157,27 @@ Confidence: [High / Medium / Low]
 2. [Question]
 3. [Question]
 
-## 8. Follow-Up Message
+## 9. Optional Follow-Up Message
 
 [Short follow-up email or WhatsApp/LinkedIn message]
 
-## 9. Likely Objections
+## 10. Likely Objections
 
 | Objection | Suggested Response |
 |---|---|
 | [Objection] | [Response] |
 
-## 10. Missing Information
+## 11. Missing Information
 
 - [Missing item 1]
 - [Missing item 2]
 - [Missing item 3]
 
-## 11. Recommended Next Action
+## 12. Recommended Next Action
 
 [One clear next action for the salesperson]
 
-## 12. Sources Reviewed
+## 13. Sources Reviewed
 
 - [URL 1]
 - [URL 2]
@@ -174,7 +192,7 @@ The brief must be:
 - Evidence-based.
 - Specific to the company.
 - Clear about unknowns.
-- Practical for cold email and cold calls.
+- Practical for salespeople who will write or place the outreach themselves.
 
 Do not:
 
@@ -215,9 +233,9 @@ Examples:
 - Company industry appears relevant but website has little detail.
 - Contact role is guessed from generic department email.
 
-## 7. Cold Email Rules
+## 7. Optional Cold Email Rules
 
-The email should:
+If an email draft is included, it should:
 
 - Be under 140 words.
 - Mention one real personalization hook.
@@ -233,9 +251,9 @@ Preferred CTA examples:
 - "Is procurement for transformers handled by your team or another department?"
 - "Are you open to adding a China factory supplier for upcoming requirements?"
 
-## 8. Cold Call Rules
+## 8. Optional Cold Call Rules
 
-The cold call opener should:
+If a call opener is included, it should:
 
 - Be under 30 seconds.
 - Quickly say who Xinhua is.

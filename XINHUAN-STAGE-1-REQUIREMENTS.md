@@ -198,9 +198,15 @@ Phone / WhatsApp:
 
 - +86 181 1040 2889
 
-## 10. Outreach Style
+## 10. Sales Team Usage
 
-Tone:
+Primary Stage 1 usage:
+
+- Produce source-backed prospect information that Xinhua salespeople can review and use for their own cold email and cold calls.
+- Do not make outreach automation the core deliverable yet.
+- Include optional outreach support only after the core information is clear.
+
+Tone for optional outreach support:
 
 - Friendly.
 - Professional.
@@ -215,7 +221,7 @@ Language:
 
 - English only for Stage 1.
 
-Preferred calls to action:
+Preferred calls to action if optional outreach text is included:
 
 - Ask if they source transformers.
 - Ask for procurement contact.
@@ -257,7 +263,7 @@ Avoid:
 
 Stage 1 output:
 
-- Markdown report.
+- Markdown prospect intelligence brief.
 
 Later outputs:
 
@@ -274,7 +280,7 @@ Lead score:
 
 Cold call script:
 
-- Include every time.
+- Optional. Useful, but secondary to accurate prospect information.
 
 ## 13. Technical Preferences
 
@@ -302,7 +308,7 @@ Paid services:
 
 Build first:
 
-- Single company URL to outreach brief plus lead score.
+- Single company URL to prospect intelligence brief plus lead score.
 
 Build later:
 
@@ -314,7 +320,8 @@ Version 1 priority:
 
 Most important feature:
 
-- Better personalized messages from available public information are more important than finding emails.
+- Accurate, useful prospect information from public sources is more important than outreach text.
+- Better personalized messages are useful later, but Stage 1 should first help salespeople understand the lead.
 
 ## 15. Needed Before Implementation Test
 
@@ -325,6 +332,6 @@ That URL will be used to validate:
 - Website extraction.
 - Buyer type classification.
 - Lead scoring.
-- Outreach brief generation.
-- Cold email draft quality.
-- Cold call opener quality.
+- Prospect intelligence brief generation.
+- Sales-relevant information quality.
+- Optional cold email and cold call support quality.
